@@ -20,8 +20,8 @@ Fyrir hvert vélmenni þarf:
 * Nokkrar snúrur.
 
 Þegar það er búið að sitja vélmennið saman lítur það svona út:
-![](https://raw.githubusercontent.com/Galdur/robolord/master/RoboFront.jpg)
-![](https://raw.githubusercontent.com/Galdur/robolord/master/RoboBack.jpg)
+![Front sides](https://raw.githubusercontent.com/Galdur/robolord/master/RoboFront.jpg)
+![Back sides](https://raw.githubusercontent.com/Galdur/robolord/master/RoboBack.jpg)
+![Under side](https://raw.githubusercontent.com/Galdur/robolord/master/RoboBottom.jpg)
 
-
-Stillingarnar á XBee-inu eru gerðar í gegnum forritið XCTU og líta svona út:
+Stillingarnar á XBee-inu eru gerðar í gegnum forrit eins og XCTU og líta svona út:
