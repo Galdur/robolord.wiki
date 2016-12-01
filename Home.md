@@ -24,4 +24,10 @@ Fyrir hvert vélmenni þarf:
 ![Back sides](https://raw.githubusercontent.com/Galdur/robolord/master/RoboBack.jpg)
 ![Under side](https://raw.githubusercontent.com/Galdur/robolord/master/RoboBottom.jpg)
 
-Stillingarnar á XBee-inu eru gerðar í gegnum forrit eins og XCTU og líta svona út:
+Stillingarnar á XBee-inu eru gerðar í gegnum forrit eins og XCTU
+en þar þurfa bæði CH og ID að vera það sama.
+Eitt XBee-ið skal hafa MY sem 1 og DL sem 0.
+Hitt XBee-ið skal hafa MY sem 0 og DL sem 0.
+Hérna er dæmi um hvernig það getur litið út:
+![](https://raw.githubusercontent.com/Galdur/robolord/master/Robot1XBee.PNG)
+![](https://raw.githubusercontent.com/Galdur/robolord/master/Robot2XBee.PNG)
