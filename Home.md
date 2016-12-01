@@ -18,3 +18,10 @@ Fyrir hvert vélmenni þarf:
 * Eitt Arduino Wireless Proto Shield.
 * Einn Ardunio XBee PRO S1.
 * Nokkrar snúrur.
+
+Þegar það er búið að sitja vélmennið saman lítur það svona út:
+![](https://raw.githubusercontent.com/Galdur/robolord/master/RoboFront.jpg)
+![](https://raw.githubusercontent.com/Galdur/robolord/master/RoboBack.jpg)
+
+
+Stillingarnar á XBee-inu eru gerðar í gegnum forritið XCTU og líta svona út:
