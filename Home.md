@@ -1,0 +1,20 @@
+Velkominn á robolord wiki-ið!
+Búið til af Sigurði Galdri Loftssyni og Thomas Ara Bech.
+
+Þetta eru tvö vélmenni sem ferðast um eins og blind skordýr.
+Vélmenni 1 keyrir kóða sem segir til um hvert það fer og sendir svo skipanir á vélmenni 2 þannig að það fer hreyfist alveg eins og vélmenni 1.
+
+Fyrir hvert vélmenni þarf:
+* Tvo VEX 2-wire motor 269.
+* Tvö VEX dekk og eitt VEX omni-dekk.
+* Tvo VEX motor controller 29.
+* Vex byggingar efni.
+* Fjölmargar skrúfur og festingar.
+* Tape.
+* Eitt VEX 7.2V 3000mVh NiMH POWER PACK.
+* Einn 9V rafhlaða.
+* Eitt breadboard.
+* Eitt Arduino UNO.
+* Eitt Arduino Wireless Proto Shield.
+* Einn Ardunio XBee PRO S1.
+* Nokkrar snúrur.
