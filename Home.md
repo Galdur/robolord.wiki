@@ -37,3 +37,8 @@ Hitt XBee-ið skal hafa MY sem 0 og DL sem 0.
 Hérna er dæmi um hvernig það getur litið út:
 ![](https://raw.githubusercontent.com/Galdur/robolord/master/Robot1XBee.PNG)
 ![](https://raw.githubusercontent.com/Galdur/robolord/master/Robot2XBee.PNG)
+
+Fyrir framtíðar útfærslur á þessu mætti bæta við sensorum þannig að vélmennin myndu sýður keyra á veggi og slíkt.
+Það væri líka fínt að gera fleiri vélmenni þannig að "swarm"-ið væri stærra og skemmtilegra.
+Það væri líka mögulegt að skipta út mótorunum fyrir nákvæmari mótor þannig að vélmennin myndu beygja jafn mikið.
+Við gætum líka bætt við einhvarskonar tengi við tölvu þannig að það væri hægt að stjórna vélmönnunum og slökkva á þeim ef þörf er.
