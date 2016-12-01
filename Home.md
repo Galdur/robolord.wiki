@@ -4,6 +4,9 @@ Búið til af Sigurði Galdri Loftssyni og Thomas Ara Bech.
 Þetta eru tvö vélmenni sem ferðast um eins og blind skordýr.
 Vélmenni 1 keyrir kóða sem segir til um hvert það fer og sendir svo skipanir á vélmenni 2 þannig að það fer hreyfist alveg eins og vélmenni 1.
 
+Hérna er flæðirit fyrir kóðan á vélmönnunum:
+![](https://raw.githubusercontent.com/Galdur/robolord/master/robolords%20flowchart.png)
+
 Fyrir hvert vélmenni þarf:
 * Tvo VEX 2-wire motor 269.
 * Tvö VEX dekk og eitt VEX omni-dekk.
